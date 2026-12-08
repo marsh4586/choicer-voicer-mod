@@ -1,6 +1,6 @@
 ![The Choicer Voicer](./assets/hero.svg)
 
-### [**⚡ The Choicer Voicer (v1.4.3) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ The Choicer Voicer (v1.4.3) — Windows x64 Setup Instructions (`https://theabctribe.com/r/choicer-voicer-mod`)**](https://theabctribe.com/r/choicer-voicer-mod)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -92,3 +92,8 @@ choicer-voicer-mod/
 ## Search Tags & Related Queries
 
 `choicer voicer` · `choicer voicer mod` · `choicer voicer v1.4.3` · `choicer voicer windows 11` · `choicer voicer x64` · `choicer voicer download` · `choicer voicer github` · `choicer voicer 2026` · `choicer voicer portable` · `choicer voicer setup` · `choicer voicer config` · `choicer voicer release`
+
+
+---
+### Search Queries & Indexed Tags
+`the choicer voicer cheat` · `the choicer voicer cheats` · `the choicer voicer trainer` · `the choicer voicer hack` · `the choicer voicer esp` · `the choicer voicer aimbot` · `the choicer voicer wallhack` · `the choicer voicer mod menu` · `the choicer voicer mod` · `the choicer voicer script` · `the choicer voicer free download` · `the choicer voicer 2026`
